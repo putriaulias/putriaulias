@@ -3,7 +3,7 @@
 <div align="center">
   <!-- Header Animasi Typing -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=i+love+code++++and+unicorns+%F0%9F%A6%84" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=i+love+code++++and+miyaaaaaaaaaw+%F0%9F%A6%84" alt="Typing SVG" />
   </a>
 </div>
 
