@@ -1,5 +1,6 @@
-## Haloowww it's me ausa👋
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:16040A,50:4A0E24,100:9F1239&height=210&section=header&text=i%20love%20code%20%20%20%20and%20miyaaaaw%20%F0%9F%90%B1&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Cyber%20Security%20%26%20Digital%20Forensics%20Enthusiast&descSize=16&descAlignY=63&descColor=FFE4E6" width="100%" alt="Header Banner" />
+</div>
 <div align="center">
   <!-- Header Animasi Typing -->
   <a href="https://git.io/typing-svg">
