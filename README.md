@@ -1,11 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:16040A,50:4A0E24,100:9F1239&height=210&section=header&text=i%20love%20code%20%20%20%20and%20miyaaaaw%20%F0%9F%90%B1&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Cyber%20Security%20%26%20Digital%20Forensics%20Enthusiast&descSize=16&descAlignY=63&descColor=FFE4E6" width="100%" alt="Header Banner" />
+  <!-- Banner Wave Burgundy -->
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:16040A,50:4A0E24,100:9F1239&height=210&section=header&text=i%20love%20code%20%20%20%20and%20unicorns%20%F0%9F%90%B1&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Cyber%20Security%20%26%20Digital%20Forensics%20Enthusiast&descSize=16&descAlignY=63&descColor=FFE4E6" width="100%" alt="Header Banner" />
 </div>
+
+<br/>
+
 <div align="center">
-  <!-- Header Animasi Typing -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=i+love+code++++and+miyaaaaaaaaaw+%F0%9F%A6%84" alt="Typing SVG" />
-  </a>
+  <!-- Animasi Pac-Man Contribution Graph -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/putriaulias/putriaulias/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/putriaulias/putriaulias/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/putriaulias/putriaulias/output/pacman-contribution-graph.svg">
+  </picture>
 </div>
 
 <br/>
